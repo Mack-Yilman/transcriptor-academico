@@ -1,5 +1,37 @@
 # Historial de versiones
 
+## 4.1.0 — 2026-11-30
+
+Apuntes más didácticos sin perder fidelidad. Se diagnosticó la 4.0.0 leyendo como estudiante las salidas de Claude Sonnet y Gemini Flash sobre las mismas dos clases reales, y la 4.1.0 se probó con Sonnet y dos muestras de Flash: el tercer nivel de título ahora aparece, la clase larga pasó de 19 a 13 temas con Sonnet, y los mensajes literales y los datos se conservan.
+
+### Índice
+
+- Rango de duración por tema: entre 5 y 10 minutos de clase (unas 750 a 1 500 palabras), salvo clases más cortas; los tramos menores se unen al vecino con el que comparten asunto. Referencia de proporción: 1 o 2 temas en clases cortas y entre 6 y 12 en clases de una hora.
+- Un dato suelto (como un costo o una fecha) nunca es un subtema: va en el subtema vecino.
+- Regla para el tercer nivel (`X.Y.Z.`): se crea cuando un subtema trata dos o más partes distintas con contenido propio (habitual en subtemas de más de ~600 palabras con partes diferenciadas), manteniendo juntos los elementos paralelos.
+
+### Formato
+
+- Los sub-subtemas pasan a usar encabezado real `#### X.Y.Z. [emoji] Nombre` en lugar de negrita (`**X.Y.Z. ...**`), manteniendo la prohibición de `#`, `#####` y divisores.
+- Callouts: tope de 2 por subtema (`📌 Dictado` no cuenta); no repiten lo ya dicho en la prosa o viñetas de al lado y se escriben de forma directa.
+- `💡 Definición` incluye cuando el expositor se detiene a definir un término central; `🎯 Énfasis docente` se reserva para examen, evaluaciones, fechas, tareas y lo recalcado expresamente (los consejos y recomendaciones pasan a la prosa o viñetas, atribuidos).
+- `🔬 Caso` ordena preguntas de examen y casos resueltos como **Enunciado** → **Razonamiento** → **Respuesta**, solo con las partes que dio el expositor.
+- `📌 Dictado` deja de ser una cita `>`: lleva la etiqueta en su propia línea seguida del texto íntegro en un bloque de código `text` (una oración por línea), solo para textos completos que sirven para copiar.
+- Tablas como opción preferida para comparaciones con dos o más criterios; flechas en el texto también para cadenas de causas explicadas por el expositor.
+
+### Fidelidad y registro
+
+- Registro escrito formal y claro en tercera persona, comprensible sin haber asistido a la clase ni visto la pantalla, manteniendo los términos técnicos del expositor.
+- Tabla «De lo oral a lo escrito»: reemplazo de deícticos de pantalla, registro neutro sin diminutivos ni coloquialismos vacíos, preguntas retóricas pasadas a afirmación, contar el contenido sin narrar al expositor y fusión de repeticiones seguidas.
+- Didáctica dentro de la fidelidad: idea central primero si el expositor la dio, conectores de orden y contraste (y de causa solo si él la explicó), y **negrita** en el término clave solo la primera vez que aparece en el tema.
+- Se elimina también la crónica de la clase (esperas y comentarios de alumnos que no aportan información).
+- Comillas textuales («…») solo para metáforas, signos o expresiones que fijan un concepto o términos acuñados por el expositor, con un máximo de una por subtema.
+- Errores de reconocimiento de voz: se corrigen también términos técnicos cuando el contexto deja una sola lectura posible; la marca «(¿?)» se usa sobre todo en negaciones, cifras y unidades dudosas.
+
+### Pruebas
+
+- Checklist actualizada para verificar los encabezados `####`, el tope y uso de callouts, `📌 Dictado` en bloque de código, el registro escrito sin deícticos, los temas de 5 a 10 minutos y las comillas con propósito.
+
 ## 4.0.0 — 2026-10-16
 
 Versión centrada en la calidad de los apuntes, probada con Gemini 3.8 Flash (agy) y Claude Sonnet sobre dos clases reales de materias distintas: una de programación (22 min) y una de cirugía cardíaca (1 h 42 min).
