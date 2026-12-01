@@ -93,29 +93,29 @@ Al terminar el último tema, el asistente cierra con:
 ### Cómo arma el índice
 
 - **Sigue el orden de la clase** y, si el docente anuncia su estructura («primero…, luego…»), la respeta.
-- **Temas de tamaño parejo:** cada tema abarca como máximo unos 10 minutos de clase, para que se desarrolle completo en una sola respuesta. Una clase de una hora y media sale en unos 10 temas; una de 20 minutos, en 3 o 4.
+- **Temas de tamaño parejo:** cada tema abarca entre 5 y 10 minutos de clase (salvo que la clase entera sea más corta), para que se desarrolle completo en una sola respuesta sin fragmentar tramos pequeños. Una clase de una hora sale en unos 6 a 12 temas; una de 20 minutos, en 2 a 4.
 - **Nombres cortos, con las palabras del docente**, no títulos de libro de texto.
-- **Solo lo que se dio:** si el docente anuncia un tema y no llega a darlo, no aparece en el índice.
+- **Solo lo que se dio y con cuerpo propio:** si el docente anuncia un tema y no llega a darlo, no aparece en el índice; un dato suelto nunca es un subtema, y el tercer nivel (`X.Y.Z.`) se usa cuando un subtema tiene dos o más partes distintas con contenido propio.
 - Si la transcripción trae marcas de tiempo, cada tema muestra su intervalo (`[0:00–9:40]`), para que ubiques el tramo en la grabación.
 
 ### Cómo se ven los apuntes
 
-- **Fieles:** no resume, no inventa datos, años ni fuentes, y no llama «principio» o «ley» a lo que el docente no presentó así. Pasa a limpio las frases del docente con sus palabras, sin convertirlas en un libro de texto ni agregar explicaciones que no dio. Los números, plazos y comparaciones quedan como los dijo.
-- **Errores de la grabación:** corrige una palabra mal transcrita solo cuando la correcta es inequívoca; si hay duda, la deja y la marca con «(¿?)» para que la revises en la grabación.
-- **Limpios:** quita muletillas, cortes de audio, bromas, saludos y marcas de tiempo, pero conserva las fechas de examen, las tareas, los consejos del docente y lo que recalca.
+- **Fieles y claros:** no resume, no inventa datos, años ni fuentes, y no llama «principio» o «ley» a lo que el docente no presentó así. Pasa a limpio las frases del docente a un español escrito formal y claro en tercera persona (sin narrar al expositor ni señalar la pantalla), con sus palabras y términos técnicos, sin convertirlas en un libro de texto ni agregar explicaciones que no dio. Los números, plazos y comparaciones quedan como los dijo.
+- **Errores de la grabación:** corrige una palabra o un término técnico mal transcrito solo cuando el contexto hace inequívoca la correcta; si hay duda (sobre todo en negaciones, cifras o unidades), la deja y la marca con «(¿?)» para que la revises en la grabación.
+- **Limpios:** quita muletillas, cortes de audio, bromas, saludos, marcas de tiempo, comentarios de alumnos sin aporte y esperas de la clase, pero conserva las fechas de examen, las tareas, los consejos del docente (en la prosa o en viñetas) y lo que recalca.
 - **Sin nombres de alumnos:** las preguntas y respuestas de la clase aparecen como «un alumno preguntó…; el docente respondió…». Una pregunta tardía sobre un tema anterior queda donde se hizo, indicando a qué subtema se refiere.
-- **Siempre con la misma jerarquía:** cada tema lleva su título (`## 📘 Tema 1: …`) y sus subtítulos (`### 1.1. 🔹 …`), y los sub-subtítulos en negrita (`**1.1.1. 🔸 …**`) cuando el contenido tiene esa profundidad. Bajo el título del tema no hay párrafos sueltos: todo va dentro de sus subtítulos.
+- **Siempre con la misma jerarquía:** cada tema lleva su título (`## 📘 Tema 1: …`), sus subtítulos (`### 1.1. 🔹 …`) y sus sub-subtítulos (`#### 1.1.1. 🔸 …`, nunca en negrita) cuando el índice los tiene. Los `####` se pegan bien en Notion y Obsidian, donde se convierten en encabezado 4 y aparecen en el esquema de navegación. Bajo el título del tema no hay párrafos sueltos: todo va dentro de sus subtítulos.
 - **Con formato según el contenido:**
 
   | Recurso | Para qué |
   |---|---|
-  | Prosa | Explicaciones |
+  | Prosa | Explicaciones (con **negrita** en el término clave solo la primera vez que aparece) |
   | Viñetas, con sangría cuando hay jerarquía | Enumeraciones y clasificaciones |
-  | Listas numeradas | Procesos |
-  | Tablas | Comparaciones y datos |
+  | Listas numeradas o flechas (`→`) | Procesos, secuencias y cadenas de causas explicadas |
+  | Tablas | Comparaciones (opción preferida si hay dos o más criterios) y datos |
   | Esquemas con `├──` | Decisiones con ramas |
-  | Bloques de código | Código dictado |
-  | Callouts (💡 🎯 ⚠️ 🔬 📌) | Definiciones, énfasis del docente, alertas, casos y textos dictados |
+  | Bloques de código | Código dictado y textos completos dictados para copiar (`📌 Dictado`) |
+  | Callouts (`💡 🎯 ⚠️ 🔬`) | Definiciones centrales, énfasis de examen o evaluación, alertas y casos resueltos (`Enunciado` → `Razonamiento` → `Respuesta`); máximo 2 por subtema, sin repetir lo dicho en la prosa |
 
   No repite la misma plantilla en cada tema.
 - **Legibles en cualquier lugar:** solo usa markdown básico y símbolos Unicode para las fórmulas (x², √, ≤), así que se ven bien en el chat, en el terminal y al exportarlos a un documento.

@@ -66,6 +66,16 @@ test('solo hay dos bloques de código: el índice y el ejemplo de esquema', () =
   assert.ok(esquema.includes('```\n') && esquema.includes('├──'), 'el ejemplo de esquema usa ├── en un bloque sin lenguaje');
 });
 
+test('v4.1: sub-subtema con #### real, tope de callouts y 📌 Dictado fuera de la cita', () => {
+  // La negrita no aparecía en el esquema de Notion ni de Obsidian; #### sí (probado el 2026-11-30).
+  assert.match(cuerpo, /\| Sub-subtema \| `#### X\.Y\.Z\. \[emoji\] Nombre`/);
+  assert.doesNotMatch(cuerpo, /`\*\*X\.Y\.Z\./, 'no queda el formato en negrita');
+  const callouts = seccion('### Callouts', '### Anti-plantilla');
+  assert.match(callouts, /como máximo \*\*2 callouts por subtema\*\*/);
+  assert.match(callouts, /\| `📌 \*\*Dictado:\*\*` \|.*bloque de código `text`/, '📌 va en bloque de código, no como cita >');
+  assert.doesNotMatch(callouts, /`> 📌/);
+});
+
 test('cada mensaje literal del flujo aparece idéntico en el recordatorio final', () => {
   // El aviso de orden no reconocida vive en la sección 🔒; el resto, en el flujo.
   const flujo = literales(
